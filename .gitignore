@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+# made by the build
+*.glb
+*.blend
+*.blend1
+review/
+textures/
+spec.json

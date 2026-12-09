@@ -1,0 +1,7 @@
+{
+ "harbour-cook": {"face": {"skin": "#D9A07C", "iris": "#6B4A2E", "age": 0.65, "jaw": 1.12, "square": 0.4, "cheek": 1.2, "nose_w": 1.3, "nose_l": 1.08, "brow": "#6E655C", "brow_t": 0.052, "brow_tilt": 0.01, "hood": 0.5, "smile": 0.014, "beard": "full", "beard_c": "#7A7068", "scalp": "#6E655C", "temple": 0.05},
+  "hair": {"colour": "#7A7068", "light": "#B5ABA0", "flow": "back", "crop": 1, "locks": 0, "volume": 0.05, "side": 0.025, "nape": 0.03, "fade": 0.35}},
+ "kite-runner": {"face": {"skin": "#C68A5E", "iris": "#3E6A78", "age": 0.05, "jaw": 0.9, "square": 0.15, "chin_w": 0.8, "cheek": 1.25, "hollow": 0.2, "brow_ridge": 0.2, "nose_w": 0.95, "nose_l": 0.9, "brow": "#33241C", "brow_t": 0.034, "brow_arch": 0.026, "eye_w": 0.134, "eye_tilt": 0.02, "lashes": 0.8, "lips": "#A85A4E", "smile": 0.018, "scalp": "#3A2A20", "ears": false},
+  "hair": {"colour": "#4A3426", "light": "#8A6444", "flow": "part", "part": -0.14, "volume": 0.09, "wave": 0.5, "long": 3.7, "front_hang": 0.4, "locks": 30, "side_length": 0}},
+ "ridge-troll": {"face": {"skin": "#7C8FA6", "iris": "#E0A83A", "age": 0.5, "jaw": 1.22, "square": 0.9, "chin": 1.35, "chin_w": 1.3, "muscle": 0.9, "brow_ridge": 1.2, "nose_w": 1.4, "nose_l": 0.85, "nose_out": 1.1, "brow": "#3C4656", "brow_t": 0.05, "brow_tilt": 0.022, "eye_w": 0.112, "eye_up": 0.044, "lips": "#5E6C82", "smile": -0.01, "ear_point": 0.2, "scalp": "#7C8FA6"}}
+}
